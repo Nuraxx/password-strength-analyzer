@@ -46,10 +46,11 @@ A small beginner-friendly cybersecurity mini project that checks how strong a pa
   ```
 
 ## How to run the project
+
 1. Open a terminal in this folder.
-2. Run:
-   ```bash
-  python3 main.py
-   ```
+
+2. Create virtual environment:
+```bash
+python3 -m venv .venv
 
 That’s it — a small window will open and you can test passwords.
